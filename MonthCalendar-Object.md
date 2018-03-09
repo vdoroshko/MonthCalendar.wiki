@@ -1,5 +1,3 @@
-# MonthCalendar Object
-
 Creates a **MonthCalendar** instance.
 
 ## Syntax
