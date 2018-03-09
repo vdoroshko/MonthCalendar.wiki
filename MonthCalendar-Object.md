@@ -35,11 +35,11 @@ A new <code>MonthCalendar</code> object.
 
 ## Exceptions
 
-#### TypeError
+### TypeError
 
 Thrown if the <code>year</code> or <code>month</code> or <code>firstDayOfWeek</code> parameters are not a number type.
 
-#### RangeError
+### RangeError
 
 Thrown if the <code>year</code> and <code>month</code> parameters results in an invalid combination.
 
