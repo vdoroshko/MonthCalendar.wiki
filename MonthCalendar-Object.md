@@ -4,7 +4,7 @@ The **MonthCalendar** object provides support for generating month calendars.
 
 <pre>
 new MonthCalendar();
-new MonthCalendar(<i>date</i>);
+new MonthCalendar(<i>date</i>[, <i>firstDayOfWeek</i>]);
 new MonthCalendar(<i>year</i>, <i>month</i>[, <i>firstDayOfWeek</i>]);
 </pre>
 
@@ -13,7 +13,7 @@ new MonthCalendar(<i>year</i>, <i>month</i>[, <i>firstDayOfWeek</i>]);
 <dl>
   <dt>date</dt>
   <dd>
-    <p>A <code>Date</code> object to use.</p>
+    <p>A <code>Date</code> object the year and the month of which will be used for the calendar.</p>
   </dd>
   <dt>year</dt>
   <dd>
@@ -31,15 +31,15 @@ new MonthCalendar(<i>year</i>, <i>month</i>[, <i>firstDayOfWeek</i>]);
 
 ## Return Value
 
-A new <code>MonthCalendar</code> object.
+A new <code>MonthCalendar</code> object representing the month calendar for the specified year and the month.
 
 ## Exceptions
 
-### TypeError
+#### TypeError
 
 Thrown if the <code>year</code> or <code>month</code> or <code>firstDayOfWeek</code> parameters are not a number type.
 
-### RangeError
+#### RangeError
 
 Thrown if the <code>year</code> and <code>month</code> parameters results in an invalid combination.
 
